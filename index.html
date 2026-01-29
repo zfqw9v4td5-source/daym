@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>613 Capital Luxe | Book Appointment</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header class="header">
+    <img src="logo.png" alt="613 Capital Luxe" class="logo">
+  </header>
+
+  <main id="app">
+
+    <!-- PAGE 1: Landing -->
+    <section class="page active" id="page-landing">
+      <h1>Book Your Appointment</h1>
+      <p class="sub">Black-Owned • Ottawa</p>
+
+      <button class="card" onclick="goTo('page-services')">Hair Braiding</button>
+      <button class="card" onclick="goTo('page-services')">Weaves & Extensions</button>
+      <button class="card" onclick="goTo('page-services')">Wigs & Haircare</button>
+    </section>
+
+    <!-- PAGE 2: Services -->
+    <section class="page" id="page-services">
+      <h1>Select a Service</h1>
+
+      <button class="card" onclick="goTo('page-booking')">
+        Knotless Braids
+        <span>$180</span>
+      </button>
+
+      <button class="card" onclick="goTo('page-booking')">
+        Sew-In Weave
+        <span>$150</span>
+      </button>
+
+      <button class="card" onclick="goTo('page-booking')">
+        Wig Install
+        <span>$120</span>
+      </button>
+    </section>
+
+    <!-- PAGE 3: Date & Time -->
+    <section class="page" id="page-booking">
+      <h1>Choose Date & Time</h1>
+
+      <input type="date" />
+      <input type="time" />
+
+      <button class="primary" onclick="goTo('page-confirm')">
+        Continue
+      </button>
+    </section>
+
+    <!-- PAGE 4: Customer Info -->
+    <section class="page" id="page-confirm">
+      <h1>Your Details</h1>
+
+      <input type="text" placeholder="Full Name" />
+      <input type="email" placeholder="Email Address" />
+      <input type="tel" placeholder="Phone Number" />
+
+      <button class="primary" onclick="goTo('page-success')">
+        Confirm Booking
+      </button>
+    </section>
+
+    <!-- PAGE 5: Success -->
+    <section class="page" id="page-success">
+      <h1>Appointment Booked</h1>
+      <p class="success">You’re all set. We’ll see you soon.</p>
+      <button class="primary" onclick="goTo('page-landing')">
+        Book Another
+      </button>
+    </section>
+
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
